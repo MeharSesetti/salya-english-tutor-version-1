@@ -1,0 +1,11 @@
+{
+  "name": "salya-english-tutor-version-1",
+  "version": "1.0.0",
+  "description": "Front‑end for Salya English Tutor – will be hosted on Cloudflare Workers AI",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\""
+  },
+  "author": "",
+  "license": "MIT"
+}
