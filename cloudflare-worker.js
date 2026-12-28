@@ -22,8 +22,7 @@ export default {
       headers: {
         "content-type": "text/html; charset=utf-8",
         // Allow the Three.js CDN and block unsafe inline scripts
-        "content-security-policy":
-          "script-src 'self' https://cdn.jsdelivr.net; object-src 'none'"
+        "content-security-policy": "script-src 'self' https://cdn.jsdelivr.net; object-src 'none'"
       }
     });
   }
